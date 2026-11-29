@@ -1,0 +1,37 @@
+[
+  {
+    "id": "mobile-first",
+    "message": "Winnipeg business owners: try opening your website on your phone. Is your phone number easy to find, and can a customer request a quote without hunting for the form? Our free self-audit helps you review these basics.",
+    "approved": false
+  },
+  {
+    "id": "local-search",
+    "message": "When someone searches for your service in Winnipeg, consistent business information matters. Check that your hours, contact details and service areas are current. Start with our free digital self-audit.",
+    "approved": false
+  },
+  {
+    "id": "clear-next-step",
+    "message": "A useful homepage tells customers what you do, where you work and what to do next. Winnipeg Web Works helps local businesses identify opportunities to improve their online presence.",
+    "approved": false
+  },
+  {
+    "id": "measurement",
+    "message": "Before spending more on advertising, decide what a useful result looks like: calls, quote requests or bookings. Start with a website self-audit and build your marketing plan around real goals.",
+    "approved": false
+  },
+  {
+    "id": "service-clarity",
+    "message": "Does your website answer the questions customers ask most often? Clear descriptions of your services and service area can help visitors decide whether to contact you. Try our free self-audit.",
+    "approved": false
+  },
+  {
+    "id": "contact-check",
+    "message": "Try contacting your own business through your website. Check that the contact form works, the phone number is correct and customers know what happens next. Winnipeg Web Works offers a free self-audit.",
+    "approved": false
+  },
+  {
+    "id": "review-week",
+    "message": "Set aside a few minutes this week to review your website, business listings and content. Look for outdated details and confusing next steps. Our free self-audit offers a starting point.",
+    "approved": false
+  }
+]
