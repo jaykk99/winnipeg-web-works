@@ -850,7 +850,10 @@
     }).then(function (res) {
       if (!res.ok) throw new Error("Request failed: " + res.status);
       return res.json();
-    }).then(function () {
+    }).then(function (result) {
+      if (result == null || (result.success !== true && result.success !== "true")) {
+        throw new Error("The form provider did not accept the request.");
+      }
       msg.className = "ok";
       msg.textContent = "\u2713 Got it! We\u2019ll email you within one business day to book your audit call.";
       form.reset();
