@@ -4,7 +4,7 @@
 # production branch "main", no build command, output dir ".". That
 # creates winnipeg-web-works.pages.dev as an ADDITIONAL home; it does
 # not change the current live sites (jaykk99.github.io/winnipeg-web-works,
-# winnipeg-web-works.onrender.com). Static content; the lead form posts
+# winnipeg-web-works.pages.dev). Static content; the lead form posts
 # to its form endpoint, so no database wiring.
 name = "winnipeg-web-works"
 pages_build_output_dir = "."

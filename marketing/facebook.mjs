@@ -39,7 +39,7 @@ try{
   const save=async()=>{const tmp=ledger+'.tmp';await writeFile(tmp,JSON.stringify(records,null,2)+'\n',{mode:0o600});await rename(tmp,ledger);};
   const row={id:post.id,message:post.message,day:date,status:'pending'};records.push(row);await save();
   // Never automatically retry a POST: timeout can mean the server already published it.
-  const link=new URL('https://winnipeg-web-works.onrender.com/');link.searchParams.set('utm_source','facebook');link.searchParams.set('utm_medium','organic');link.searchParams.set('utm_campaign','webworks-organic');
+  const link=new URL('https://winnipeg-web-works.pages.dev/');link.searchParams.set('utm_source','facebook');link.searchParams.set('utm_medium','organic');link.searchParams.set('utm_campaign','webworks-organic');
   const id=await publish(post.message,link.href);
   row.status='sent';row.facebookId=id;await save();console.log('Published '+id);
  }

@@ -1,8 +1,8 @@
-Live: https://winnipeg-web-works.onrender.com/
+Live: https://winnipeg-web-works.pages.dev/
 
 # Winnipeg Web Works
 
-Live: https://winnipeg-web-works.onrender.com/ (Render)
+Live: https://winnipeg-web-works.pages.dev/ (Render)
 
 Single-page static marketing site for Winnipeg Web Works — a digital-credibility studio for Winnipeg businesses ("We Find Where Your Website Is Losing You Customers"). Free 15-minute audit lead-gen; paid engagements from $10,000.
 
@@ -24,7 +24,7 @@ Luxury rebrand (2026-09-30): deep ink + champagne gold palette, Fraunces display
 ## Deploy
 
 Static site — no build step, no dependencies, no environment variables.
-Hosted on Render at https://winnipeg-web-works.onrender.com/ — push
+Hosted on Render at https://winnipeg-web-works.pages.dev/ — push
 to `main` and Render redeploys automatically. The old Vercel deployment is
 paused.
 
